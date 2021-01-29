@@ -1,0 +1,3 @@
+* Welkom
+* Benodigde software
+* Installatiebeschrijving
