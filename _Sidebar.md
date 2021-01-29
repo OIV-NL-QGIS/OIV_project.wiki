@@ -1,3 +1,3 @@
 * Welkom
 * Benodigde software
-* Installatiebeschrijving
+[Installatiebeschrijving](https://github.com/OIV-NL-QGIS/OIV_project/wiki/Installatiebeschrijving-OIV)
