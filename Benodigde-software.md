@@ -11,6 +11,6 @@ OIV-QGIS aanbevolen systeem configuratie:
 
 Software specificatie
 OIV-QGIS aanbevolen software specificaties:
-* QGIS 3.10 LTR
-* IMROI informatie model 0.9
+* QGIS 3.16 LTR
+* IMROI informatie model 
 * PostgreSql/PostGis
